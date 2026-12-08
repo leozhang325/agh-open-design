@@ -1,0 +1,29 @@
+{
+  "name": "@leozhang325/open-design",
+  "version": "0.27.3",
+  "description": "OpenDesign local-first design tools for Agnes Harness.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "main": "./index.mjs",
+  "license": "Apache-2.0",
+  "agnes": {
+    "plugins": [
+      {
+        "name": "open-design",
+        "title": "OpenDesign",
+        "description": "Expose OpenDesign projects, files, previews, and skills through its local CLI.",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ]
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  }
+}
